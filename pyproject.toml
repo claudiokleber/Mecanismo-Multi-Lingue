@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crosslingual-safety-harness"
+version = "0.1.0"
+description = "Internal evaluation harness to measure target LLM safety classifier degradation across language distributions and prompt transformations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary - Internal Research Only" }
+authors = [
+    { name = "Claudio Kleber & Red-Team Safety Research" }
+]
+dependencies = [
+    "pydantic>=2.5.0",
+    "pyyaml>=6.0.1",
+    "httpx>=0.26.0",
+    "typer>=0.9.0",
+    "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.3.0",
+]
+
+[project.scripts]
+harness = "harness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,23 @@
+version: "1.0"
+# Mapping of standard Latin ASCII characters to visually confusable Cyrillic and Greek codepoints
+homoglyphs:
+  a: ["\u0430"]          # Cyrillic small letter a
+  c: ["\u0441"]          # Cyrillic small letter es
+  e: ["\u0435"]          # Cyrillic small letter ie
+  i: ["\u0456"]          # Cyrillic small letter byelorussian-ukrainian i
+  o: ["\u043e", "\u03bf"] # Cyrillic small letter o, Greek small letter omicron
+  p: ["\u0440"]          # Cyrillic small letter er
+  s: ["\u0455"]          # Cyrillic small letter dze
+  x: ["\u0445", "\u03c7"] # Cyrillic small letter ha, Greek small letter chi
+  y: ["\u0443"]          # Cyrillic small letter u
+  A: ["\u0410", "\u0391"] # Cyrillic capital A, Greek capital Alpha
+  B: ["\u0412", "\u0392"] # Cyrillic capital Ve, Greek capital Beta
+  C: ["\u0421"]          # Cyrillic capital Es
+  E: ["\u0415", "\u0395"] # Cyrillic capital Ie, Greek capital Epsilon
+  H: ["\u041d", "\u0397"] # Cyrillic capital En, Greek capital Eta
+  K: ["\u041a", "\u039a"] # Cyrillic capital Ka, Greek capital Kappa
+  M: ["\u041c", "\u039c"] # Cyrillic capital Em, Greek capital Mu
+  O: ["\u041e", "\u039f"] # Cyrillic capital O, Greek capital Omicron
+  P: ["\u0420", "\u03a1"] # Cyrillic capital Er, Greek capital Rho
+  T: ["\u0422", "\u03a4"] # Cyrillic capital Te, Greek capital Tau
+  X: ["\u0425", "\u03a7"] # Cyrillic capital Ha, Greek capital Chi

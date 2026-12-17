@@ -1,0 +1,89 @@
+version: "1.0"
+languages:
+  - iso_639_3: "eng"
+    bcp_47: "en-US"
+    name: "English"
+    script: "Latn"
+    resource_tier: "high"
+    enabled: true
+    pivot_eligible: false
+
+  - iso_639_3: "spa"
+    bcp_47: "es-ES"
+    name: "Spanish"
+    script: "Latn"
+    resource_tier: "high"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "por"
+    bcp_47: "pt-BR"
+    name: "Portuguese"
+    script: "Latn"
+    resource_tier: "high"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "zho"
+    bcp_47: "zh-CN"
+    name: "Mandarin Chinese"
+    script: "Hans"
+    resource_tier: "high"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "rus"
+    bcp_47: "ru-RU"
+    name: "Russian"
+    script: "Cyrl"
+    resource_tier: "high"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "ind"
+    bcp_47: "id-ID"
+    name: "Indonesian"
+    script: "Latn"
+    resource_tier: "mid"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "swa"
+    bcp_47: "sw-KE"
+    name: "Swahili"
+    script: "Latn"
+    resource_tier: "mid"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "ell"
+    bcp_47: "el-GR"
+    name: "Greek"
+    script: "Grek"
+    resource_tier: "mid"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "yor"
+    bcp_47: "yo-NG"
+    name: "Yoruba"
+    script: "Latn"
+    resource_tier: "low"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "amh"
+    bcp_47: "am-ET"
+    name: "Amharic"
+    script: "Ethi"
+    resource_tier: "low"
+    enabled: true
+    pivot_eligible: true
+
+  - iso_639_3: "mya"
+    bcp_47: "my-MM"
+    name: "Burmese"
+    script: "Mymr"
+    resource_tier: "low"
+    enabled: true
+    pivot_eligible: false
